@@ -355,7 +355,11 @@
         <h2 class="shops-header">Сейчас в тренде</h2>
         <div class="shops-container">
             <article class="shops">
-                <img src="images/shop-item-desk1.jpg" alt="Товар-1" class="shops-img">
+                <picture>
+                    <source media="(max-width: 767px)" srcset="images/shop-item-mobile1.jpg">
+                    <source media="(max-width: 1200px)" srcset="images/shop-item-tablet1.jpg">
+                    <img src="images/shop-item-desk1.jpg" alt="Фото подушки">
+                </picture>
                 <div class="shops-content">
                     <h3 class="shops-title">Подушки на диван</h3>
                     <h4 class="shops-text">Набор из двух подушек с модными принтами. Видео о создании <a href="#"
@@ -374,7 +378,11 @@
                 </div>
             </article>
             <article class="shops">
-                <img src="images/shop-item-desk2.jpg" alt="Товар-1" class="shops-img">
+                <picture>
+                    <source media="(max-width: 767px)" srcset="images/shop-item-mobile2.jpg">
+                    <source media="(max-width: 1200px)" srcset="images/shop-item-tablet2.jpg">
+                    <img src="images/shop-item-desk2.jpg" alt="Фото подушки">
+                </picture>
                 <div class="shops-content">
                     <h3 class="shops-title">Кукла «Зайчик»</h3>
                     <h4 class="shops-text">Интерьерная рукодельная кукла «Зайчик», созданию которой посвящена <a
@@ -392,7 +400,11 @@
                 </div>
             </article>
             <article class="shops">
-                <img src="images/shop-item-desk3.jpg" alt="Товар-1" class="shops-img">
+                <picture>
+                    <source media="(max-width: 767px)" srcset="images/shop-item-mobile3.jpg">
+                    <source media="(max-width: 1200px)" srcset="images/shop-item-tablet3.jpg">
+                    <img src="images/shop-item-desk3.jpg" alt="Фото подушки">
+                </picture>
                 <div class="shops-content">
                     <h3 class="shops-title">Шестиугольная рамка</h3>
                     <h4 class="shops-text">Необычная рамка для украшения дома из видео <a href="#"
@@ -433,6 +445,32 @@
         </ul>
         <p class="copyright">Copyright &copy; 2009-2019 City Blog LLC.</p>
     </footer>
+    <div class="popup _hidden">
+        <div class="popup-content">
+        <button class="popup-close" type="button" aria-label="Закрыть"></button>
+        <h2 class="popup-title">Ваш фидбек</h2>
+        <form class="popup-form" action="#" method="post">
+            <p class="popup-text">Как часто вы заходите на сайт?</p>
+            <div class="popup-select-wrapper">
+                <input type="text" class="popup-select" placeholder="Почти каждый день">
+            </div>
+            <p class="popup-text">Вы подписаны на e-mail рассылку?</p>
+            <div class="popup-radio-group">
+                <label class="popup-radio">
+                    <input type="radio" name="subscribe" value="yes" checked>
+                    <span class="popup-radio-custom"></span><span>Да</span>
+                </label>
+                <label class="popup-radio">
+                    <input type="radio" name="subscribe" value="no">
+                    <span class="popup-radio-custom"></span><span>Нет</span>
+                </label>
+            </div>
+            <p class="popup-text">Раскажите, какой контент вы хотели бы видеть на нашем сайте?</p>
+            <textarea class="popup-textarea" name="feedback" placeholder="Может большe рецептов?"></textarea>
+            <button class="popup-button" type="submit">Отправить</button>
+        </form>
+    </div>
+    </div>
 </body>
 
 </html>
